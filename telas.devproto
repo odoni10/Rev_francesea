@@ -1,0 +1,4843 @@
+{
+	"version": 1,
+	"nodes": [
+		{
+			"id": "1x62mfh",
+			"type": "frame",
+			"name": "Tela inicial",
+			"preset": "desktop",
+			"x": 1251,
+			"y": -276,
+			"w": 1440,
+			"h": 900,
+			"fill": "#12151C",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "40d5kl6",
+					"type": "rect",
+					"name": "Retângulo 2",
+					"x": 1568,
+					"y": -276,
+					"w": 1121,
+					"h": 161,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#12151C",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-40d5kl6",
+							"type": "solid",
+							"color": "#161a22",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "nj7uume",
+					"type": "rect",
+					"name": "Retângulo 1",
+					"x": 1251,
+					"y": -276,
+					"w": 321,
+					"h": 901,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#12151C",
+					"stroke": "#C9A25A",
+					"strokeWidth": 1,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-nj7uume",
+							"type": "solid",
+							"color": "#161a22",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "9biyruk",
+					"type": "image",
+					"name": "01-emblema-calomnie.svg",
+					"src": "imagens/calomnie-kit/svg/01-emblema-calomnie.svg",
+					"fit": "cover",
+					"x": 1267,
+					"y": -241,
+					"w": 262,
+					"h": 199,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"imagePosition": "left"
+				},
+				{
+					"id": "hq9tlfg",
+					"type": "text",
+					"name": "Texto 1",
+					"text": "CALOMNIE",
+					"x": 1272,
+					"y": -31,
+					"w": 252,
+					"h": 39,
+					"fontSize": 34,
+					"fontWeight": 600,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "8symbba",
+					"type": "text",
+					"name": "Texto 2",
+					"text": "Sistema de verificação",
+					"x": 1264,
+					"y": 3,
+					"w": 281,
+					"h": 40,
+					"fontSize": 22,
+					"fontWeight": 500,
+					"fontFamily": "Inter",
+					"color": "#C9A25A",
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "62r9jyw",
+					"type": "line",
+					"name": "Linha 1",
+					"x": 1277,
+					"y": 40,
+					"w": 258,
+					"h": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": "#C9A25A",
+					"strokeWidth": 2,
+					"filters": {}
+				},
+				{
+					"id": "1yh14ml",
+					"type": "image",
+					"name": "icone-porta-entrada.png",
+					"src": "imagens/calomnie-kit/png/icone-porta-entrada.png",
+					"fit": "cover",
+					"x": 1303,
+					"y": 97,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "6khyj9e",
+					"type": "text",
+					"name": "Texto 3",
+					"text": "Entrada",
+					"x": 1331,
+					"y": 98,
+					"w": 96,
+					"h": 31,
+					"fontSize": 23,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": "#E2C58A",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#FFFFFF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "dsvqi61",
+					"type": "image",
+					"name": "18-citacao-menu.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/18-citacao-menu.png",
+					"fit": "cover",
+					"x": 1276,
+					"y": 430,
+					"w": 291,
+					"h": 178,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "b4q2p30",
+					"type": "image",
+					"name": "icone-casa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-casa.png",
+					"fit": "cover",
+					"x": 1303,
+					"y": 148,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "x15b84s",
+					"type": "text",
+					"name": "Texto 4",
+					"text": "Visão Geral",
+					"x": 1332,
+					"y": 152,
+					"w": 200,
+					"h": 40,
+					"fontSize": 23,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": "#E2C58A",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "9qj9uzr",
+					"type": "image",
+					"name": "icone-documento.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-documento.png",
+					"fit": "cover",
+					"x": 1303,
+					"y": 201,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "jws1gtc",
+					"type": "text",
+					"name": "Texto 5",
+					"text": "Nova denúncia",
+					"x": 1312,
+					"y": 203,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "wdxqvdl",
+					"type": "image",
+					"name": "icone-escudo-defesa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-escudo-defesa.png",
+					"fit": "cover",
+					"x": 1303,
+					"y": 251,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "oqhj3na",
+					"type": "text",
+					"name": "Texto 6",
+					"text": "Dossiê",
+					"x": 1332,
+					"y": 251,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "q0iycp3",
+					"type": "image",
+					"name": "icone-selo-k.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-selo-k.png",
+					"fit": "cover",
+					"x": 1303,
+					"y": 301,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "akldrbm",
+					"type": "text",
+					"name": "Texto 7",
+					"text": "Registro de calúnias",
+					"x": 1334,
+					"y": 304,
+					"w": 237,
+					"h": 44,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "nrf6ukn",
+					"type": "image",
+					"name": "13-banner-praca-guilhotina.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/13-banner-praca-guilhotina.png",
+					"fit": "cover",
+					"x": 1577,
+					"y": -277,
+					"w": 1211,
+					"h": 160,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "yso9y2k",
+					"type": "text",
+					"name": "Texto 8",
+					"text": "Bem-Vindo ao Calomnie",
+					"x": 1603,
+					"y": -224,
+					"w": 440,
+					"h": 40,
+					"fontSize": 40,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "msnhiof",
+					"type": "text",
+					"name": "Texto 9",
+					"text": "Comitê de vigilância de Paris",
+					"x": 1603,
+					"y": -194,
+					"w": 331,
+					"h": 40,
+					"fontSize": 22,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "1465wum",
+					"type": "image",
+					"name": "icone-calendario.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-calendario.png",
+					"fit": "cover",
+					"x": 2318,
+					"y": -258,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "nn4iv1m",
+					"type": "text",
+					"name": "Texto 10",
+					"text": "14 de Ventoso, Ano II",
+					"x": 2348,
+					"y": -260,
+					"w": 235,
+					"h": 31,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "h1xgben",
+					"type": "text",
+					"name": "Texto 11",
+					"text": "4 de Março de 1749",
+					"x": 2350,
+					"y": -241,
+					"w": 233,
+					"h": 40,
+					"fontSize": 12,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "9trnpzc",
+					"type": "line",
+					"name": "Linha 2",
+					"x": 2501,
+					"y": -260,
+					"w": 0,
+					"h": 38,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"filters": {},
+					"skewY": -2
+				},
+				{
+					"id": "9k59vm7",
+					"type": "image",
+					"name": "icone-pessoa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-pessoa.png",
+					"fit": "cover",
+					"x": 2507,
+					"y": -257,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "x1xxbzw",
+					"type": "text",
+					"name": "Texto 12",
+					"text": "Comitê Central",
+					"x": 2539,
+					"y": -258,
+					"w": 200,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "luh0efr",
+					"type": "text",
+					"name": "Paris",
+					"text": "Paris",
+					"x": 2540,
+					"y": -237,
+					"w": 200,
+					"h": 40,
+					"fontSize": 10,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "59oxlt8",
+					"type": "rect",
+					"name": "Retângulo 3",
+					"x": 1620,
+					"y": -56,
+					"w": 1019,
+					"h": 621,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-59oxlt8",
+							"type": "solid",
+							"color": {
+								"var": "fwwtvwg"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "rmyf8p6",
+					"type": "rect",
+					"name": "Retângulo 4",
+					"x": 2083,
+					"y": -55,
+					"w": 558,
+					"h": 620,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "rgdoqmq",
+					"type": "image",
+					"name": "01-emblema-calomnie.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/01-emblema-calomnie.png",
+					"fit": "cover",
+					"x": 1707,
+					"y": 5,
+					"w": 233,
+					"h": 194,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "3zummy0",
+					"type": "text",
+					"name": "Texto 14",
+					"text": "Calomnie",
+					"x": 1674,
+					"y": 209,
+					"w": 307,
+					"h": 80,
+					"fontSize": 60,
+					"fontWeight": 600,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "fvhyo5v",
+					"type": "text",
+					"name": "Texto 15",
+					"text": "No terror, uma denúncia sem prova bastava para prender alguém. Aqui, quem acusa vai para balança",
+					"x": 1644,
+					"y": 341,
+					"w": 403,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 200,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "roas2oh"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "4n9nmtx",
+					"type": "text",
+					"name": "Texto 16",
+					"text": "Entrar no sistema",
+					"x": 2134,
+					"y": -7,
+					"w": 260,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "7ysbht8",
+					"type": "text",
+					"name": "Texto 17",
+					"text": "Nome",
+					"x": 2135,
+					"y": 64,
+					"w": 200,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "xevnn7h",
+					"type": "text",
+					"name": "Texto 17 (cópia)",
+					"text": "Entrar Como",
+					"x": 2135,
+					"y": 169,
+					"w": 200,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "hb9wqqa",
+					"type": "text",
+					"name": "Texto 17 (cópia) (cópia) (cópia)",
+					"text": "Certificado de Civismo",
+					"x": 2135,
+					"y": 275,
+					"w": 200,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "iv94020",
+					"type": "text",
+					"name": "Texto 17 (cópia) (cópia) (cópia) (cópia)",
+					"text": "Entrar",
+					"x": 2268,
+					"y": 464,
+					"w": 200,
+					"h": 40,
+					"fontSize": 20,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "j04lwo1"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "hqxhjlo",
+					"type": "rect",
+					"name": "Retângulo 5",
+					"x": 2135,
+					"y": 88,
+					"w": 456,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "tgrdtoq",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia)",
+					"x": 2135,
+					"y": 196,
+					"w": 456,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "9wsobza",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia) (cópia)",
+					"x": 2135,
+					"y": 300,
+					"w": 456,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "clpcs86",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia) (cópia) (cópia) (cópia)",
+					"x": 2135,
+					"y": 452,
+					"w": 456,
+					"h": 46,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 4,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "ycpp3ml"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"stroke": "#C9A25A",
+			"fills": [
+				{
+					"id": "legacy-fill-1x62mfh",
+					"type": "solid",
+					"color": "#12151c",
+					"opacity": 1,
+					"visible": true,
+					"blend": ""
+				}
+			],
+			"layoutGrids": [
+				{
+					"visible": true,
+					"color": "#963C3C",
+					"type": "grid",
+					"count": 12,
+					"gutter": 20,
+					"margin": 20,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0,
+					"size": 52
+				}
+			],
+			"strokeWidth": 1
+		},
+		{
+			"id": "kyyzfj3",
+			"type": "frame",
+			"name": "Nova denúncia",
+			"preset": "desktop",
+			"x": 2751,
+			"y": -276,
+			"w": 1440,
+			"h": 900,
+			"fill": "#12151C",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "6w5j25k",
+					"type": "rect",
+					"name": "Retângulo 2",
+					"x": 3068,
+					"y": -276,
+					"w": 1121,
+					"h": 161,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#12151C",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-40d5kl6",
+							"type": "solid",
+							"color": "#161a22",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "wkfdx54",
+					"type": "rect",
+					"name": "Retângulo 1",
+					"x": 2751,
+					"y": -276,
+					"w": 321,
+					"h": 901,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#12151C",
+					"stroke": "#C9A25A",
+					"strokeWidth": 1,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-nj7uume",
+							"type": "solid",
+							"color": "#161a22",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "ugjh9oi",
+					"type": "image",
+					"name": "01-emblema-calomnie.svg",
+					"src": "imagens/calomnie-kit/svg/01-emblema-calomnie.svg",
+					"fit": "cover",
+					"x": 2767,
+					"y": -241,
+					"w": 262,
+					"h": 199,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"imagePosition": "left"
+				},
+				{
+					"id": "6ul10t4",
+					"type": "text",
+					"name": "Texto 1",
+					"text": "CALOMNIE",
+					"x": 2772,
+					"y": -31,
+					"w": 252,
+					"h": 39,
+					"fontSize": 34,
+					"fontWeight": 600,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "7n76u2o",
+					"type": "text",
+					"name": "Texto 2",
+					"text": "Sistema de verificação",
+					"x": 2764,
+					"y": 3,
+					"w": 281,
+					"h": 40,
+					"fontSize": 22,
+					"fontWeight": 500,
+					"fontFamily": "Inter",
+					"color": "#C9A25A",
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "x5qd3mb",
+					"type": "line",
+					"name": "Linha 1",
+					"x": 2777,
+					"y": 40,
+					"w": 258,
+					"h": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": "#C9A25A",
+					"strokeWidth": 2,
+					"filters": {}
+				},
+				{
+					"id": "v8rot4i",
+					"type": "image",
+					"name": "icone-porta-entrada.png",
+					"src": "imagens/calomnie-kit/png/icone-porta-entrada.png",
+					"fit": "cover",
+					"x": 2803,
+					"y": 97,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "r4nnz9w",
+					"type": "text",
+					"name": "Texto 3",
+					"text": "Entrada",
+					"x": 2831,
+					"y": 98,
+					"w": 96,
+					"h": 31,
+					"fontSize": 23,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": "#E2C58A",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#FFFFFF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "ecz5q36",
+					"type": "image",
+					"name": "18-citacao-menu.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/18-citacao-menu.png",
+					"fit": "cover",
+					"x": 2776,
+					"y": 430,
+					"w": 291,
+					"h": 178,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "06d2kbg",
+					"type": "image",
+					"name": "icone-casa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-casa.png",
+					"fit": "cover",
+					"x": 2803,
+					"y": 148,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "dgco2xh",
+					"type": "text",
+					"name": "Texto 4",
+					"text": "Visão Geral",
+					"x": 2832,
+					"y": 152,
+					"w": 200,
+					"h": 40,
+					"fontSize": 23,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": "#E2C58A",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "swdc857",
+					"type": "image",
+					"name": "icone-documento.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-documento.png",
+					"fit": "cover",
+					"x": 2803,
+					"y": 201,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "vs0lp9e",
+					"type": "text",
+					"name": "Texto 5",
+					"text": "Nova denúncia",
+					"x": 2812,
+					"y": 203,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "nrhp6g9",
+					"type": "image",
+					"name": "icone-escudo-defesa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-escudo-defesa.png",
+					"fit": "cover",
+					"x": 2803,
+					"y": 251,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "3p33rzp",
+					"type": "text",
+					"name": "Texto 6",
+					"text": "Dossiê",
+					"x": 2832,
+					"y": 251,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "zwbfj15",
+					"type": "image",
+					"name": "icone-selo-k.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-selo-k.png",
+					"fit": "cover",
+					"x": 2803,
+					"y": 301,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "oi275sv",
+					"type": "text",
+					"name": "Texto 7",
+					"text": "Registro de calúnias",
+					"x": 2834,
+					"y": 304,
+					"w": 237,
+					"h": 44,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "qmmgezz",
+					"type": "image",
+					"name": "13-banner-praca-guilhotina.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/13-banner-praca-guilhotina.png",
+					"fit": "cover",
+					"x": 3077,
+					"y": -277,
+					"w": 1211,
+					"h": 160,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "e3hsw7v",
+					"type": "text",
+					"name": "Texto 8",
+					"text": "Bem-Vindo ao Calomnie",
+					"x": 3103,
+					"y": -224,
+					"w": 440,
+					"h": 40,
+					"fontSize": 40,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "zpu0fvg",
+					"type": "text",
+					"name": "Texto 9",
+					"text": "Comitê de vigilância de Paris",
+					"x": 3103,
+					"y": -194,
+					"w": 331,
+					"h": 40,
+					"fontSize": 22,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "7z4t75d",
+					"type": "image",
+					"name": "icone-calendario.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-calendario.png",
+					"fit": "cover",
+					"x": 3818,
+					"y": -258,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "qnmvppu",
+					"type": "text",
+					"name": "Texto 10",
+					"text": "14 de Ventoso, Ano II",
+					"x": 3848,
+					"y": -260,
+					"w": 235,
+					"h": 31,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "2t54jdd",
+					"type": "text",
+					"name": "Texto 11",
+					"text": "4 de Março de 1749",
+					"x": 3850,
+					"y": -241,
+					"w": 233,
+					"h": 40,
+					"fontSize": 12,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "9tljcnv",
+					"type": "line",
+					"name": "Linha 2",
+					"x": 4001,
+					"y": -260,
+					"w": 0,
+					"h": 38,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"filters": {},
+					"skewY": -2
+				},
+				{
+					"id": "o6jef0g",
+					"type": "image",
+					"name": "icone-pessoa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-pessoa.png",
+					"fit": "cover",
+					"x": 4007,
+					"y": -257,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "u6noy55",
+					"type": "text",
+					"name": "Texto 12",
+					"text": "Comitê Central",
+					"x": 4039,
+					"y": -258,
+					"w": 200,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "aohalwa",
+					"type": "text",
+					"name": "Paris",
+					"text": "Paris",
+					"x": 4040,
+					"y": -237,
+					"w": 200,
+					"h": 40,
+					"fontSize": 10,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "f4l3gef",
+					"type": "rect",
+					"name": "Retângulo 4",
+					"x": 3115,
+					"y": -68,
+					"w": 558,
+					"h": 642,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "wyr17am",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia)",
+					"x": 3722,
+					"y": -70,
+					"w": 424,
+					"h": 642,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "ed4xxlp",
+					"type": "text",
+					"name": "Texto 16",
+					"text": "Nova Denúncia",
+					"x": 3129,
+					"y": -56,
+					"w": 260,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "gfn9bvp",
+					"type": "text",
+					"name": "Texto 16 (cópia)",
+					"text": "Força da Denúncia",
+					"x": 3737,
+					"y": -59,
+					"w": 260,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "oke5459",
+					"type": "text",
+					"name": "Texto 17",
+					"text": "Quem você está acusando?",
+					"x": 3128,
+					"y": 48,
+					"w": 284,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "h1a5a9c",
+					"type": "text",
+					"name": "Texto 17 (cópia)",
+					"text": "Sua relação com essa pessoa",
+					"x": 3131,
+					"y": 156,
+					"w": 284,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "l8yrzvb",
+					"type": "text",
+					"name": "Texto 17 (cópia) (cópia)",
+					"text": "O que aconteceu? Quando e onde?",
+					"x": 3130,
+					"y": 256,
+					"w": 297,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "qlogeag",
+					"type": "text",
+					"name": "Texto 17 (cópia) (cópia) (cópia)",
+					"text": "Testemunha",
+					"x": 3130,
+					"y": 400,
+					"w": 297,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 300,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "ur3n4zd",
+					"type": "rect",
+					"name": "Retângulo 5",
+					"x": 3127,
+					"y": 88,
+					"w": 509,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "9h1l4sz",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia)",
+					"x": 3126,
+					"y": 196,
+					"w": 509,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "fze4ebq",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia) (cópia)",
+					"x": 3128,
+					"y": 428,
+					"w": 509,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "f0hnxmq",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia) (cópia) (cópia)",
+					"x": 3126,
+					"y": 504,
+					"w": 215,
+					"h": 48,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "xifkesm"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "aisnwbb",
+					"type": "rect",
+					"name": "Retângulo 5 (cópia) (cópia)",
+					"x": 3126,
+					"y": 296,
+					"w": 509,
+					"h": 77,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 5,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-hqxhjlo",
+							"type": "solid",
+							"color": {
+								"var": "j04lwo1"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "r1e7l7f",
+					"type": "text",
+					"name": "Texto 68",
+					"text": "Selar Denúncia",
+					"x": 3132,
+					"y": 509,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"stroke": "#C9A25A",
+			"fills": [
+				{
+					"id": "legacy-fill-1x62mfh",
+					"type": "solid",
+					"color": "#12151c",
+					"opacity": 1,
+					"visible": true,
+					"blend": ""
+				}
+			],
+			"layoutGrids": [
+				{
+					"visible": true,
+					"color": "#963C3C",
+					"type": "grid",
+					"count": 12,
+					"gutter": 20,
+					"margin": 20,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0,
+					"size": 52
+				}
+			],
+			"strokeWidth": 1
+		},
+		{
+			"id": "p1v5jbe",
+			"type": "frame",
+			"name": "Visão Geral",
+			"preset": "desktop",
+			"x": 1238,
+			"y": 777,
+			"w": 1440,
+			"h": 900,
+			"fill": "#12151C",
+			"radius": 0,
+			"opacity": 1,
+			"visible": true,
+			"locked": false,
+			"clip": true,
+			"children": [
+				{
+					"id": "54skfqt",
+					"type": "rect",
+					"name": "Retângulo 2",
+					"x": 1555,
+					"y": 777,
+					"w": 1121,
+					"h": 161,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#12151C",
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-40d5kl6",
+							"type": "solid",
+							"color": "#161a22",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "8eprwcr",
+					"type": "rect",
+					"name": "Retângulo 1",
+					"x": 1238,
+					"y": 777,
+					"w": 321,
+					"h": 901,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#12151C",
+					"stroke": "#C9A25A",
+					"strokeWidth": 1,
+					"radius": 0,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-nj7uume",
+							"type": "solid",
+							"color": "#161a22",
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "ypp5nlp",
+					"type": "image",
+					"name": "01-emblema-calomnie.svg",
+					"src": "imagens/calomnie-kit/svg/01-emblema-calomnie.svg",
+					"fit": "cover",
+					"x": 1254,
+					"y": 812,
+					"w": 262,
+					"h": 199,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"imagePosition": "left"
+				},
+				{
+					"id": "s5qophz",
+					"type": "text",
+					"name": "Texto 1",
+					"text": "CALOMNIE",
+					"x": 1259,
+					"y": 1022,
+					"w": 252,
+					"h": 39,
+					"fontSize": 34,
+					"fontWeight": 600,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "500n7tv",
+					"type": "text",
+					"name": "Texto 2",
+					"text": "Sistema de verificação",
+					"x": 1251,
+					"y": 1056,
+					"w": 281,
+					"h": 40,
+					"fontSize": 22,
+					"fontWeight": 500,
+					"fontFamily": "Inter",
+					"color": "#C9A25A",
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "w27s9yz",
+					"type": "line",
+					"name": "Linha 1",
+					"x": 1264,
+					"y": 1093,
+					"w": 258,
+					"h": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": "#C9A25A",
+					"strokeWidth": 2,
+					"filters": {}
+				},
+				{
+					"id": "4r7jn1c",
+					"type": "image",
+					"name": "icone-porta-entrada.png",
+					"src": "imagens/calomnie-kit/png/icone-porta-entrada.png",
+					"fit": "cover",
+					"x": 1290,
+					"y": 1150,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "vfly42x",
+					"type": "text",
+					"name": "Texto 3",
+					"text": "Entrada",
+					"x": 1318,
+					"y": 1151,
+					"w": 96,
+					"h": 31,
+					"fontSize": 23,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": "#E2C58A",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#FFFFFF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "umnuuqf",
+					"type": "image",
+					"name": "18-citacao-menu.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/18-citacao-menu.png",
+					"fit": "cover",
+					"x": 1263,
+					"y": 1483,
+					"w": 291,
+					"h": 178,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "sssv2lv",
+					"type": "image",
+					"name": "icone-casa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-casa.png",
+					"fit": "cover",
+					"x": 1290,
+					"y": 1201,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "58gzzqh",
+					"type": "text",
+					"name": "Texto 4",
+					"text": "Visão Geral",
+					"x": 1319,
+					"y": 1205,
+					"w": 200,
+					"h": 40,
+					"fontSize": 23,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": "#E2C58A",
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "3goomw0",
+					"type": "image",
+					"name": "icone-documento.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-documento.png",
+					"fit": "cover",
+					"x": 1290,
+					"y": 1254,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "gtsidqw",
+					"type": "text",
+					"name": "Texto 5",
+					"text": "Nova denúncia",
+					"x": 1299,
+					"y": 1256,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "center",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "f5t7vbn",
+					"type": "image",
+					"name": "icone-escudo-defesa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-escudo-defesa.png",
+					"fit": "cover",
+					"x": 1290,
+					"y": 1304,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "cc55wm1",
+					"type": "text",
+					"name": "Texto 6",
+					"text": "Dossiê",
+					"x": 1319,
+					"y": 1304,
+					"w": 200,
+					"h": 40,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "5ezv1ip",
+					"type": "image",
+					"name": "icone-selo-k.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-selo-k.png",
+					"fit": "cover",
+					"x": 1290,
+					"y": 1354,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "i0kmw8v",
+					"type": "text",
+					"name": "Texto 7",
+					"text": "Registro de calúnias",
+					"x": 1321,
+					"y": 1357,
+					"w": 237,
+					"h": 44,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "ao926jc",
+					"type": "image",
+					"name": "13-banner-praca-guilhotina.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/13-banner-praca-guilhotina.png",
+					"fit": "cover",
+					"x": 1564,
+					"y": 776,
+					"w": 1211,
+					"h": 160,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "z4gtca4",
+					"type": "text",
+					"name": "Texto 8",
+					"text": "Bem-Vindo ao Calomnie",
+					"x": 1590,
+					"y": 829,
+					"w": 440,
+					"h": 40,
+					"fontSize": 40,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "9338fb0",
+					"type": "text",
+					"name": "Texto 9",
+					"text": "Comitê de vigilância de Paris",
+					"x": 1590,
+					"y": 859,
+					"w": 331,
+					"h": 40,
+					"fontSize": 22,
+					"fontWeight": 500,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {},
+					"vAlign": "middle"
+				},
+				{
+					"id": "4s1gzbm",
+					"type": "image",
+					"name": "icone-calendario.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-calendario.png",
+					"fit": "cover",
+					"x": 2305,
+					"y": 795,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "cop1hfk",
+					"type": "text",
+					"name": "Texto 10",
+					"text": "14 de Ventoso, Ano II",
+					"x": 2335,
+					"y": 793,
+					"w": 235,
+					"h": 31,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "rvt17il",
+					"type": "text",
+					"name": "Texto 11",
+					"text": "4 de Março de 1749",
+					"x": 2337,
+					"y": 812,
+					"w": 233,
+					"h": 40,
+					"fontSize": 12,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "c5sb9ya"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "ua9vr8m",
+					"type": "line",
+					"name": "Linha 2",
+					"x": 2488,
+					"y": 793,
+					"w": 0,
+					"h": 38,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 1,
+					"filters": {},
+					"skewY": -2
+				},
+				{
+					"id": "ebvd7g6",
+					"type": "image",
+					"name": "icone-pessoa.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-pessoa.png",
+					"fit": "cover",
+					"x": 2494,
+					"y": 796,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "hanhkx7",
+					"type": "text",
+					"name": "Texto 12",
+					"text": "Comitê Central",
+					"x": 2526,
+					"y": 795,
+					"w": 200,
+					"h": 40,
+					"fontSize": 15,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "ffw53mh",
+					"type": "text",
+					"name": "Paris",
+					"text": "Paris",
+					"x": 2527,
+					"y": 816,
+					"w": 200,
+					"h": 40,
+					"fontSize": 10,
+					"fontWeight": 400,
+					"fontFamily": "Georgia",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "yvsk97g",
+					"type": "rect",
+					"name": "Retângulo 4",
+					"x": 1596,
+					"y": 1200,
+					"w": 994,
+					"h": 409,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 7,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "ojiui4y",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia) (cópia)",
+					"x": 1602,
+					"y": 984,
+					"w": 273,
+					"h": 157,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 7,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "wqiq2ki",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia) (cópia) (cópia) (cópia)",
+					"x": 1966,
+					"y": 984,
+					"w": 273,
+					"h": 157,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 7,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "6fpywrb",
+					"type": "rect",
+					"name": "Retângulo 4 (cópia) (cópia) (cópia) (cópia) (cópia)",
+					"x": 2317,
+					"y": 984,
+					"w": 273,
+					"h": 157,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"fill": "#D9D9D9",
+					"stroke": "#111111",
+					"strokeWidth": 0,
+					"radius": 7,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-fill-rmyf8p6",
+							"type": "solid",
+							"color": {
+								"var": "547kqvk"
+							},
+							"opacity": 1,
+							"visible": true,
+							"blend": ""
+						}
+					]
+				},
+				{
+					"id": "apymy0m",
+					"type": "text",
+					"name": "Texto 34",
+					"text": "Últimas Denúncias",
+					"x": 1654,
+					"y": 1254,
+					"w": 215,
+					"h": 43,
+					"fontSize": 24,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "2pia1t9",
+					"type": "line",
+					"name": "Linha 5",
+					"x": 1653,
+					"y": 1285,
+					"w": 935,
+					"h": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"stroke": {
+						"var": "ycpp3ml"
+					},
+					"strokeWidth": 2,
+					"filters": {}
+				},
+				{
+					"id": "otylqxb",
+					"type": "image",
+					"name": "02-pergaminho.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/02-pergaminho.png",
+					"fit": "cover",
+					"x": 1615,
+					"y": 1022,
+					"w": 89,
+					"h": 80,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "12bzfqf",
+					"type": "text",
+					"name": "Texto 35",
+					"text": "247",
+					"x": 1711,
+					"y": 1025,
+					"w": 200,
+					"h": 40,
+					"fontSize": 35,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "6lya9uc",
+					"type": "text",
+					"name": "Texto 36",
+					"text": "Denúncias",
+					"x": 1711,
+					"y": 1068,
+					"w": 200,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 400,
+					"fontFamily": "Inter",
+					"color": {
+						"var": "roas2oh"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "9mo3z4v",
+					"type": "image",
+					"name": "04-alerta.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/04-alerta.png",
+					"fit": "cover",
+					"x": 1976,
+					"y": 1025,
+					"w": 89,
+					"h": 80,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "swfwi5b",
+					"type": "text",
+					"name": "Texto 37",
+					"text": "36",
+					"x": 2082,
+					"y": 1034,
+					"w": 200,
+					"h": 40,
+					"fontSize": 35,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "sk1j568",
+					"type": "text",
+					"name": "Texto 38",
+					"text": "Conflitos",
+					"x": 2082,
+					"y": 1074,
+					"w": 200,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "roas2oh"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "b7acm7t",
+					"type": "image",
+					"name": "05-lacre-k.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/05-lacre-k.png",
+					"fit": "cover",
+					"x": 2345,
+					"y": 1023,
+					"w": 89,
+					"h": 80,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "w5t3ulm",
+					"type": "text",
+					"name": "Texto 39",
+					"text": "18",
+					"x": 2442,
+					"y": 1037,
+					"w": 200,
+					"h": 40,
+					"fontSize": 35,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "6o8zovf",
+					"type": "text",
+					"name": "Texto 40",
+					"text": "Calúnias",
+					"x": 2442,
+					"y": 1075,
+					"w": 200,
+					"h": 40,
+					"fontSize": 19,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "roas2oh"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "jsez9lw",
+					"type": "text",
+					"name": "Texto 41",
+					"text": "#4827 Jeanne Morel, denunciada por Pierre Dufor",
+					"x": 1654,
+					"y": 1355,
+					"w": 592,
+					"h": 46,
+					"fontSize": 29,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "x25wgmd",
+					"type": "text",
+					"name": "Texto 41 (cópia)",
+					"text": "#4826 Jeanne Morel, denunciada por Pierre Dufor",
+					"x": 1654,
+					"y": 1407,
+					"w": 592,
+					"h": 46,
+					"fontSize": 29,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "nqcd8c8",
+					"type": "text",
+					"name": "Texto 41 (cópia) (cópia)",
+					"text": "#4825 Jeanne Morel, denunciada por Pierre Dufor",
+					"x": 1654,
+					"y": 1459,
+					"w": 592,
+					"h": 46,
+					"fontSize": 29,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "ds39qnw",
+					"type": "text",
+					"name": "Texto 41 (cópia) (cópia) (cópia)",
+					"text": "#4824 Jeanne Morel, denunciada por Pierre Dufor",
+					"x": 1654,
+					"y": 1511,
+					"w": 592,
+					"h": 46,
+					"fontSize": 29,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "gu9g9rb"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "nmna9wv",
+					"type": "text",
+					"name": "Texto 45",
+					"text": "Em Análise",
+					"x": 2434,
+					"y": 1349,
+					"w": 200,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "ycpp3ml"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "2jlt3kv",
+					"type": "text",
+					"name": "Texto 45 (cópia)",
+					"text": "Aguardando Defesa",
+					"x": 2330,
+					"y": 1401,
+					"w": 251,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "cf5qdho"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "px8hk9e",
+					"type": "text",
+					"name": "Texto 45 (cópia) (cópia)",
+					"text": "Calúnia",
+					"x": 2434,
+					"y": 1453,
+					"w": 200,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "xifkesm"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "nxp04td",
+					"type": "text",
+					"name": "Texto 45 (cópia) (cópia) (cópia)",
+					"text": "Em Análise",
+					"x": 2434,
+					"y": 1505,
+					"w": 200,
+					"h": 40,
+					"fontSize": 30,
+					"fontWeight": 400,
+					"fontFamily": "Times New Roman",
+					"color": {
+						"var": "ycpp3ml"
+					},
+					"align": "left",
+					"lineHeight": 1.25,
+					"letterSpacing": 0,
+					"fill": "transparent",
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"padding": [
+						0,
+						0,
+						0,
+						0
+					],
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"textShadows": [],
+					"filters": {}
+				}
+			],
+			"padding": [
+				0,
+				0,
+				0,
+				0
+			],
+			"shadows": [],
+			"outline": {
+				"width": 0,
+				"style": "solid",
+				"color": "#0D99FF",
+				"offset": 0
+			},
+			"filters": {},
+			"stroke": "#C9A25A",
+			"fills": [
+				{
+					"id": "legacy-fill-1x62mfh",
+					"type": "solid",
+					"color": "#12151c",
+					"opacity": 1,
+					"visible": true,
+					"blend": ""
+				}
+			],
+			"layoutGrids": [
+				{
+					"visible": true,
+					"color": "#963C3C",
+					"type": "grid",
+					"count": 12,
+					"gutter": 20,
+					"margin": 20,
+					"offset": 0,
+					"align": "stretch",
+					"width": 0,
+					"size": 52
+				}
+			],
+			"strokeWidth": 1
+		}
+	],
+	"variables": {
+		"colors": [
+			{
+				"id": "c5sb9ya",
+				"name": "Ouro Claro",
+				"value": "#e2c58a"
+			},
+			{
+				"id": "j04lwo1",
+				"name": "Fundo noite",
+				"value": "#12151c"
+			},
+			{
+				"id": "ha004q3",
+				"name": "Menu",
+				"value": "#161a22"
+			},
+			{
+				"id": "fwwtvwg",
+				"name": "Painel",
+				"value": "#1b2029"
+			},
+			{
+				"id": "547kqvk",
+				"name": "Painel claro",
+				"value": "#222833"
+			},
+			{
+				"id": "ycpp3ml",
+				"name": "Ouro",
+				"value": "#c9a25a"
+			},
+			{
+				"id": "gu9g9rb",
+				"name": "Texto",
+				"value": "#ece4d3"
+			},
+			{
+				"id": "roas2oh",
+				"name": "Texto Suave",
+				"value": "#a89f8e"
+			},
+			{
+				"id": "xifkesm",
+				"name": "Lacre",
+				"value": "#9e2b25"
+			},
+			{
+				"id": "m9cmb30",
+				"name": "Lacre Claro",
+				"value": "#c23b31"
+			},
+			{
+				"id": "cf5qdho",
+				"name": "Azul República",
+				"value": "#3d5d93"
+			},
+			{
+				"id": "gsxqszg",
+				"name": "Verde",
+				"value": "#4f6e3b"
+			},
+			{
+				"id": "dhh5cib",
+				"name": "Pergaminho",
+				"value": "#e6d5ae"
+			},
+			{
+				"id": "5hw5ulf",
+				"name": "Tinta do pergaminho",
+				"value": "#3a2e1e"
+			}
+		],
+		"numbers": []
+	}
+}

@@ -1,0 +1,375 @@
+<title>CALOMNIE Sistema</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<style>
+/* Layout: menu escuro 270 com emblema + conteúdo. Estilo "gravura de 1793": fundo noite, ouro, pergaminho, lacre vermelho. Ilustrações em SVG simples (formas básicas). Visual único escuro por escolha. */
+:root{
+  color-scheme:dark;
+  --fundo:#12151C; --menu:#161A22; --painel:#1B2029; --painel-2:#222833;
+  --ouro:#C9A25A; --ouro-2:#E2C58A; --borda:rgba(201,162,90,.28);
+  --texto:#ECE4D3; --suave:#A89F8E;
+  --lacre:#9E2B25; --lacre-2:#C23B31; --azul:#3D5D93; --verde:#4F6E3B;
+  --perg:#E6D5AE; --perg-tinta:#3A2E1E;
+  --t-marca:"Cinzel",Georgia,serif; --t:"EB Garamond",Garamond,Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--fundo);color:var(--texto);font-family:var(--t);font-size:17px;line-height:1.5}
+button,input,textarea,select{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* ===== estrutura ===== */
+.app{display:grid;grid-template-columns:270px 1fr;min-height:100%}
+.menu{background:var(--menu);border-right:1px solid var(--borda);display:flex;flex-direction:column;padding-bottom:20px}
+.emblema{text-align:center;padding:28px 20px 18px}
+.emblema svg{width:150px;height:auto}
+.emblema h1{font-family:var(--t-marca);font-weight:600;font-size:30px;letter-spacing:.06em;color:var(--ouro-2);margin-top:6px}
+.emblema small{font-family:var(--t-marca);font-size:11px;letter-spacing:.16em;color:var(--ouro)}
+.orn{display:flex;align-items:center;gap:8px;color:var(--ouro);margin:14px 24px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:var(--borda)}
+.menu nav{display:flex;flex-direction:column;margin-top:8px}
+.menu a{display:flex;align-items:center;gap:16px;padding:13px 28px;color:var(--texto);font-size:18px;border-left:3px solid transparent;transition:background .15s}
+.menu a svg{color:var(--suave)}
+.menu a:hover{background:rgba(201,162,90,.06)}
+.menu a.on{background:linear-gradient(90deg,#6E1F1B,#4A1714 85%,transparent);border-left-color:var(--ouro)}
+.menu a.on svg{color:var(--ouro-2)}
+.citacao-menu{margin:auto 20px 0;background:var(--perg);color:var(--perg-tinta);padding:20px 18px 26px;border-radius:3px;text-align:center;position:relative;font-style:italic;font-size:18px;line-height:1.35;box-shadow:inset 0 0 22px rgba(120,90,40,.45)}
+.citacao-menu small{display:block;font-size:14px;margin-top:8px}
+.citacao-menu .selo{position:absolute;right:-8px;bottom:-12px;width:48px;height:48px;font-size:22px}
+
+.principal{min-width:0;display:flex;flex-direction:column}
+.banner{position:relative;height:150px;overflow:hidden;border-bottom:1px solid var(--borda)}
+.banner svg.cena{position:absolute;inset:0;width:100%;height:100%}
+.banner .txt{position:absolute;left:36px;top:30px}
+.banner h2{font-family:var(--t);font-weight:500;font-size:40px;line-height:1.1}
+.banner .sub{font-style:italic;font-size:22px;color:var(--ouro-2)}
+.banner .lado{position:absolute;right:28px;top:30px;display:flex;gap:24px;align-items:center;font-size:16px}
+.banner .lado .bloco{display:flex;gap:10px;align-items:center;line-height:1.25}
+.banner .lado .bloco small{display:block;color:var(--suave)}
+.banner .lado .sep{width:1px;height:40px;background:var(--borda)}
+.banner .lado button{all:unset;cursor:pointer}
+.conteudo{padding:28px 32px 56px}
+.tela{display:none}.tela.on{display:block}
+
+/* ===== peças ===== */
+.painel{background:var(--painel);border:1px solid var(--borda);border-radius:6px;padding:22px 24px;min-width:0;position:relative}
+.painel h3{font-family:var(--t);font-weight:500;font-size:24px;display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--borda)}
+.painel h3 a{font-size:15px;color:var(--suave)}
+.painel h3 a:hover{color:var(--ouro-2)}
+.grid{display:grid;gap:20px}
+.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:1fr 1fr}.g-larga{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.num{display:flex;gap:18px;align-items:flex-start;border-bottom:3px solid var(--ouro)}
+.num.vm{background:linear-gradient(160deg,#4A1714,#2A1412);border-bottom-color:var(--lacre-2)}
+.num.az{border-bottom-color:var(--azul)}
+.num svg.ilu{width:62px;height:62px;flex:none}
+.num b{display:block;font-size:40px;font-weight:500;line-height:1}
+.num span{font-size:17px}
+.num small{display:block;color:var(--suave);font-size:14px;margin-top:8px}
+
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font-weight:500;color:var(--suave);padding:6px 10px 10px;border-bottom:1px solid var(--borda)}
+td{padding:9px 10px;border-bottom:1px solid rgba(201,162,90,.12)}
+tr.link{cursor:pointer}tr.link:hover td{background:rgba(201,162,90,.06)}
+.tabela{overflow-x:auto}
+.status{display:inline-block;padding:1px 12px;border-radius:99px;font-size:14px;white-space:nowrap}
+.s-an{background:#8C6A22;color:#FFF3D6}.s-df{background:#2E4673;color:#E3EAF7}.s-in{background:#2C3A52;color:#D7DFEC}.s-vf{background:#3E5A2D;color:#E5EFD9}.s-ar{background:#3A3A3A;color:#DDD}.s-fl{background:var(--lacre);color:#FBE3DF}
+
+.atencao{display:flex;gap:16px;align-items:center;padding:16px;border-radius:5px;margin-bottom:12px}
+.atencao.vm{background:linear-gradient(110deg,#5C1A16,#3A1311);border:1px solid #8A2A23}
+.atencao.pg{background:var(--perg);color:var(--perg-tinta);box-shadow:inset 0 0 20px rgba(120,90,40,.4)}
+.atencao b{display:block;font-size:19px;font-weight:600}
+.atencao.vm b{color:#F08A7E}
+.atencao span{font-size:15px}
+.atencao svg.ilu{width:44px;height:44px;flex:none}
+
+.linha-t{list-style:none;margin:0;padding:0}
+.linha-t li{display:grid;grid-template-columns:22px 56px 1fr;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(201,162,90,.12);position:relative}
+.linha-t li::before{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--ouro);justify-self:center}
+.linha-t li .d{color:var(--suave)}
+
+.justica{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0;overflow:hidden;background:radial-gradient(circle at 30% 50%,#2A2F3A,#161A22)}
+.justica svg{width:100%;height:auto;display:block}
+.justica .lema{padding:24px}
+.justica .lema p{font-family:var(--t-marca);font-size:26px;line-height:1.25;color:var(--ouro-2)}
+.justica .lema small{display:block;font-family:var(--t-marca);font-size:13px;letter-spacing:.14em;color:var(--suave);margin-top:14px;padding-top:12px;border-top:1px solid var(--borda)}
+
+.selo{display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 30%,#D2554A,var(--lacre) 55%,#5E1612);color:#F4D2C4;font-family:var(--t-marca);font-weight:700;box-shadow:inset 0 -3px 6px rgba(0,0,0,.4),0 2px 4px rgba(0,0,0,.4)}
+
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 24px;border-radius:4px;font-family:var(--t-marca);font-size:14px;font-weight:600;letter-spacing:.08em;transition:filter .15s}
+.btn:hover{filter:brightness(1.12)}
+.btn.ouro{background:linear-gradient(#D8B46C,#B48A3E);color:#21180B}
+.btn.lacre{background:linear-gradient(#B3342C,#7D211C);color:#FBE3DF}
+.btn.borda{border:1px solid var(--ouro);color:var(--ouro-2)}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.campo{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.campo label{font-size:16px;color:var(--ouro-2)}
+.campo input,.campo select,.campo textarea{background:#11141A;border:1px solid var(--borda);border-radius:4px;padding:12px 14px;font-size:17px;color:var(--texto)}
+.campo input,.campo select{height:48px;padding-block:0}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--ouro)}
+.req{display:flex;gap:10px;align-items:center;padding:8px 0;color:var(--suave);border-bottom:1px solid rgba(201,162,90,.12)}
+.req .m{width:20px;height:20px;border-radius:50%;border:1.5px solid var(--borda);display:grid;place-items:center;font-size:12px;flex:none}
+.req.ok{color:var(--texto)}.req.ok .m{background:var(--ouro);border-color:var(--ouro);color:#21180B}
+.barra{height:8px;border-radius:4px;background:#11141A;margin:6px 0 14px;overflow:hidden}
+.barra i{display:block;height:100%;transition:width .4s,background .4s}
+
+.lados{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pergaminho{background:var(--perg);color:var(--perg-tinta);padding:20px;border-radius:3px;box-shadow:inset 0 0 24px rgba(120,90,40,.45)}
+.pergaminho .quem{font-family:var(--t-marca);font-size:13px;letter-spacing:.1em;margin-bottom:8px}
+.pergaminho p.f{font-style:italic;font-size:21px;line-height:1.35}
+.carimbo{display:inline-block;margin-top:18px;padding:8px 18px;border:3px double currentColor;font-family:var(--t-marca);font-weight:700;letter-spacing:.1em;transform:rotate(-3deg)}
+
+.entrada{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--borda);border-radius:6px;overflow:hidden;min-height:520px}
+.entrada .esq{background:radial-gradient(circle at 50% 35%,#2A2F3A,#12151C);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;gap:16px}
+.entrada .esq svg{width:200px}
+.entrada .esq h2{font-family:var(--t-marca);font-size:40px;letter-spacing:.06em;color:var(--ouro-2);font-weight:600}
+.entrada .esq p{font-style:italic;font-size:20px;color:var(--suave);max-width:30ch}
+.entrada .dir{background:var(--painel);padding:48px;display:flex;flex-direction:column;justify-content:center}
+.entrada .dir h3{font-size:30px;font-weight:500;margin-bottom:24px}
+
+.cartazes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cartaz{background:var(--perg);color:var(--perg-tinta);text-align:center;padding:24px 18px;border-radius:3px;box-shadow:inset 0 0 24px rgba(120,90,40,.45)}
+.cartaz .avis{font-family:var(--t-marca);font-size:13px;letter-spacing:.18em}
+.cartaz .selo{width:70px;height:70px;font-size:32px;margin:14px auto}
+.cartaz h4{margin:0;font-size:24px;font-weight:600}
+.cartaz p{font-size:15px}
+.nota{text-align:center;color:var(--suave);font-size:14px;margin-top:32px}
+
+@media (max-width:1150px){.g4{grid-template-columns:1fr 1fr}.g-larga{grid-template-columns:1fr}}
+@media (max-width:860px){
+  .app{grid-template-columns:1fr}
+  .menu{padding-bottom:0}.emblema,.orn,.citacao-menu{display:none}
+  .menu nav{flex-direction:row;overflow-x:auto}.menu a{white-space:nowrap;padding:12px 16px;border-left:none;border-bottom:3px solid transparent}
+  .banner{height:auto;padding:24px 16px}.banner .txt,.banner .lado{position:relative;left:auto;right:auto;top:auto}.banner .lado{margin-top:12px;flex-wrap:wrap}
+  .conteudo{padding:20px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+  .g4,.g2,.lados,.entrada,.justica,.cartazes{grid-template-columns:1fr}
+  .banner h2{font-size:30px}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- emblema: louros + balança + K -->
+  <symbol id="emblema" viewBox="0 0 160 140">
+    <g id="louro-esq" fill="#C9A25A"></g>
+    <g fill="none" stroke="#C9A25A" stroke-width="2.5" stroke-linecap="round">
+      <path d="M80 10v70M62 82h36M44 30h72"/><circle cx="80" cy="12" r="4" fill="#C9A25A"/>
+      <path d="M50 30 40 54M50 30 60 54M110 30 100 54M110 30 120 54"/>
+      <path d="M36 54h28a14 6 0 0 1-28 0zM96 54h28a14 6 0 0 1-28 0z" fill="#C9A25A"/>
+    </g>
+    <text x="80" y="128" text-anchor="middle" font-family="Cinzel,serif" font-size="34" font-weight="700" fill="#E2C58A">K</text>
+  </symbol>
+  <!-- pergaminho -->
+  <symbol id="pergaminho" viewBox="0 0 64 64"><path d="M14 8h36a4 4 0 0 1 0 8h-2v38a4 4 0 0 1-4 4H12a4 4 0 0 1 0-8h2z" fill="#E6D5AE" stroke="#8A6A3A" stroke-width="1.5"/><path d="M14 50h28M22 24h20M22 30h20M22 36h16M22 42h20" stroke="#8A6A3A" stroke-width="1.5"/><path d="M28 14l4-4 4 4-4 3z" fill="#8A6A3A"/></symbol>
+  <symbol id="lupa" viewBox="0 0 64 64"><circle cx="26" cy="26" r="17" fill="rgba(160,180,210,.15)" stroke="#C9A25A" stroke-width="4"/><path d="M39 39l18 18" stroke="#7A5A2E" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="alerta" viewBox="0 0 64 64"><path d="M32 6 60 56H4z" fill="#B3342C"/><path d="M32 24v16" stroke="#FBE3DF" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="48" r="3.5" fill="#FBE3DF"/></symbol>
+  <symbol id="testemunhas" viewBox="0 0 64 64"><g fill="#4A3A26"><circle cx="20" cy="22" r="8"/><circle cx="44" cy="22" r="8"/><circle cx="32" cy="18" r="9"/><path d="M6 52c0-10 6-16 14-16s14 6 14 16zM30 52c0-10 6-16 14-16s14 6 14 16zM16 54c0-12 7-20 16-20s16 8 16 20z"/></g></symbol>
+  <symbol id="pena" viewBox="0 0 64 64"><path d="M56 6C36 8 22 22 16 46l-4 12" stroke="#4A3A26" stroke-width="2" fill="none"/><path d="M56 6c-2 18-16 32-40 40 4-18 18-34 40-40z" fill="#8A6A3A" opacity=".55"/></symbol>
+  <!-- ícones de linha -->
+  <symbol id="i-casa" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 9.5V21h14V9.5M10 21v-6h4v6"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/></symbol>
+  <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/></symbol>
+  <symbol id="i-k" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5v9M9.5 12.5l5-5M11.4 10.7l3.6 5.8"/></symbol>
+  <symbol id="i-porta" viewBox="0 0 24 24"><path d="M5 21V4.5L14 3v18M14 4h5v17M3 21h18M11 12v1"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M3.5 5h17v15.5h-17zM3.5 9.5h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-pessoa" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.5 18.5c1.2-2.5 3.2-3.5 5.5-3.5s4.3 1 5.5 3.5"/></symbol>
+  <!-- liberdade: barrete frígio + balança + cocarda -->
+  <symbol id="liberdade" viewBox="0 0 220 180">
+    <path d="M40 150h120c0-46-12-84-52-100-24-9-48-1-56 15 18-1 34 8 42 24-30 10-54 30-54 61z" fill="#9E2B25"/>
+    <path d="M40 150h120v12H40z" fill="#6E1F1B"/>
+    <circle cx="140" cy="132" r="14" fill="#3D5D93"/><circle cx="140" cy="132" r="9" fill="#ECE4D3"/><circle cx="140" cy="132" r="4" fill="#9E2B25"/>
+    <g stroke="#C9A25A" stroke-width="3" fill="none" stroke-linecap="round"><path d="M186 30v120M168 152h36M156 46h60M164 46l-8 22M164 46l8 22M208 46l-8 22M208 46l8 22"/><path d="M152 68h24a12 5 0 0 1-24 0zM196 68h24a12 5 0 0 1-24 0z" fill="#C9A25A"/></g>
+  </symbol>
+</svg>
+
+<div class="app">
+  <aside class="menu">
+    <div class="emblema"><svg viewBox="0 0 160 140" aria-hidden="true"><use href="#emblema"/></svg><h1>CALOMNIE</h1><small>SISTEMA DE VERIFICAÇÃO</small></div>
+    <div class="orn" aria-hidden="true">◆</div>
+    <nav aria-label="Menu">
+      <a href="#entrada"><svg class="i"><use href="#i-porta"/></svg>Entrada</a>
+      <a href="#visao"><svg class="i"><use href="#i-casa"/></svg>Visão geral</a>
+      <a href="#denunciar"><svg class="i"><use href="#i-doc"/></svg>Nova denúncia</a>
+      <a href="#dossie"><svg class="i"><use href="#i-escudo"/></svg>Dossiê</a>
+      <a href="#registro-k"><svg class="i"><use href="#i-k"/></svg>Registro de calúnias</a>
+    </nav>
+    <div class="citacao-menu">“A verdade também precisa de testemunhas.”<small>Comitê de Vigilância, 1793</small><span class="selo">K</span></div>
+  </aside>
+
+  <div class="principal">
+    <header class="banner">
+      <svg class="cena" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2E38"/><stop offset="1" stop-color="#12151C"/></linearGradient>
+          <linearGradient id="vela" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#12151C"/><stop offset=".45" stop-color="#12151C" stop-opacity=".95"/><stop offset=".75" stop-color="#12151C" stop-opacity=".2"/><stop offset="1" stop-color="#12151C" stop-opacity=".6"/></linearGradient></defs>
+        <rect width="1200" height="150" fill="url(#ceu)"/>
+        <g fill="#1C2029"><rect x="560" y="40" width="120" height="110"/><rect x="690" y="58" width="90" height="92"/><rect x="900" y="50" width="140" height="100"/><rect x="1050" y="64" width="150" height="86"/><path d="M560 40l60-22 60 22z"/></g>
+        <g fill="#0E1116"><rect x="780" y="6" width="8" height="130"/><rect x="826" y="6" width="8" height="130"/><rect x="774" y="2" width="66" height="8"/><path d="M788 24h38v12l-38 14z" fill="#3A4150"/><rect x="770" y="104" width="74" height="12"/></g>
+        <g id="multidao" fill="#0B0D12"></g>
+        <rect width="1200" height="150" fill="url(#vela)"/>
+      </svg>
+      <div class="txt"><h2 id="titulo-banner">Bem-vindo ao Calomnie</h2><p class="sub">Comitê de Vigilância de Paris</p></div>
+      <div class="lado">
+        <button class="bloco" id="cal" type="button" aria-label="Trocar calendário"><svg class="i" style="color:var(--ouro)"><use href="#i-cal"/></svg><span><span id="cal1">14 de ventoso, ano II</span><small id="cal2">4 de março de 1794</small></span></button>
+        <span class="sep"></span>
+        <span class="bloco"><svg class="i" style="color:var(--ouro)"><use href="#i-pessoa"/></svg><span>Comitê central<small>Paris</small></span></span>
+      </div>
+    </header>
+
+    <div class="conteudo">
+
+      <!-- ENTRADA -->
+      <section class="tela" id="t-entrada">
+        <div class="entrada">
+          <div class="esq"><svg viewBox="0 0 160 140" aria-hidden="true"><use href="#emblema"/></svg><h2>CALOMNIE</h2><p>No Terror, uma denúncia sem prova bastava para prender alguém. Aqui, quem acusa também vai para a balança.</p></div>
+          <div class="dir">
+            <h3>Entrar no sistema</h3>
+            <div class="campo"><label for="e-nome">Nome</label><input id="e-nome" value="Antoine Roux"></div>
+            <div class="campo"><label for="e-perfil">Entrar como</label><select id="e-perfil"><option value="denunciar">Cidadão</option><option value="visao">Membro do comitê</option></select></div>
+            <div class="campo"><label for="e-cert">Certificado de civismo</label><input id="e-cert" value="CV-1793-04412"></div>
+            <button class="btn ouro" id="entrar" type="button">ENTRAR</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISÃO GERAL -->
+      <section class="tela" id="t-visao">
+        <div class="grid g4" style="margin-bottom:20px">
+          <div class="painel num"><svg class="ilu" viewBox="0 0 64 64"><use href="#pergaminho"/></svg><div><b>247</b><span>Denúncias recebidas</span><small>↑ 12% na década</small></div></div>
+          <div class="painel num az"><svg class="ilu" viewBox="0 0 64 64"><use href="#lupa"/></svg><div><b>102</b><span>Casos em investigação</span><small>↑ 8% na década</small></div></div>
+          <div class="painel num vm"><svg class="ilu" viewBox="0 0 64 64"><use href="#alerta"/></svg><div><b>36</b><span>Com conflito de interesse</span><small>↑ 15% na década</small></div></div>
+          <div class="painel num"><span class="selo ilu" style="width:62px;height:62px;font-size:28px;flex:none">K</span><div><b>18</b><span>Denúncias falsas confirmadas</span><small>↑ 5% na década</small></div></div>
+        </div>
+        <div class="grid g-larga" style="margin-bottom:20px">
+          <div class="painel"><h3>Últimas denúncias<a href="#dossie">Ver todas →</a></h3>
+            <div class="tabela"><table>
+              <thead><tr><th>Caso</th><th>Acusado</th><th>Denunciante</th><th>Data</th><th>Situação</th></tr></thead>
+              <tbody>
+                <tr class="link" data-ir="dossie"><td>#4827</td><td>Jeanne Morel</td><td>Pierre Dufour</td><td>14/03/1794</td><td><span class="status s-an">Em análise</span></td></tr>
+                <tr class="link" data-ir="dossie"><td>#4826</td><td>Claire Dubois</td><td>Antoine Martin</td><td>14/03/1794</td><td><span class="status s-df">Aguardando defesa</span></td></tr>
+                <tr class="link" data-ir="dossie"><td>#4825</td><td>Étienne Bernard</td><td>Marie Dupont</td><td>13/03/1794</td><td><span class="status s-in">Investigação</span></td></tr>
+                <tr class="link" data-ir="dossie"><td>#4824</td><td>Lucien Petit</td><td>Jacques Fournier</td><td>13/03/1794</td><td><span class="status s-vf">Verificada</span></td></tr>
+                <tr class="link" data-ir="dossie"><td>#4823</td><td>Françoise Morel</td><td>Denis Lambert</td><td>12/03/1794</td><td><span class="status s-ar">Arquivada</span></td></tr>
+              </tbody></table></div></div>
+          <div class="painel"><h3>Casos que exigem atenção<a href="#dossie">Ver todos →</a></h3>
+            <a class="atencao vm" href="#dossie"><svg class="ilu" viewBox="0 0 64 64"><use href="#alerta"/></svg><div><b>Conflito de interesse</b><span>O denunciante é credor da acusada.<br>Caso #4827 · 14/03/1794</span></div></a>
+            <a class="atencao pg" href="#denunciar"><svg class="ilu" viewBox="0 0 64 64"><use href="#testemunhas"/></svg><div><b>Denúncia sem testemunhas</b><span>É preciso pelo menos uma testemunha.<br>Caso #4821 · 12/03/1794</span></div><svg class="ilu" viewBox="0 0 64 64" style="margin-left:auto"><use href="#pena"/></svg></a></div>
+        </div>
+        <div class="grid g2">
+          <div class="painel"><h3>Atividades recentes<a href="#dossie">Ver todas →</a></h3>
+            <ul class="linha-t">
+              <li><span class="d">14/03</span>Novo documento anexado ao caso #4820</li>
+              <li><span class="d">14/03</span>Defesa apresentada no caso #4819</li>
+              <li><span class="d">13/03</span>Decisão: denúncia falsa (selo K aplicado)</li>
+              <li><span class="d">13/03</span>Novo caso registrado: #4827</li>
+            </ul></div>
+          <div class="painel justica"><svg viewBox="0 0 220 180" role="img" aria-label="Barrete frígio da liberdade, cocarda e balança da justiça"><use href="#liberdade"/></svg>
+            <div class="lema"><p>Justiça com equilíbrio.</p><small>LIBERDADE · IGUALDADE · FRATERNIDADE</small></div></div>
+        </div>
+      </section>
+
+      <!-- NOVA DENÚNCIA -->
+      <section class="tela" id="t-denunciar">
+        <div class="grid g-larga">
+          <div class="painel"><h3>Nova denúncia</h3>
+            <div id="form">
+              <div class="campo"><label for="d-nome">Quem você está acusando?</label><input id="d-nome" value="Claude Bernard, comerciante de vinho"></div>
+              <div class="campo"><label for="d-rel">Sua relação com essa pessoa</label><select id="d-rel"><option value="ok">Nenhuma</option><option value="ok">Vizinho</option><option value="x">Concorrente</option><option value="x">Credor ou devedor</option><option value="x">Parente ou ex-cônjuge</option></select></div>
+              <div class="campo"><label for="d-fato">O que aconteceu? Quando e onde?</label><textarea id="d-fato" rows="4">Ele parece aristocrata e não gosta da República.</textarea></div>
+              <div class="campo"><label for="d-test">Testemunha</label><input id="d-test" placeholder="Nome da testemunha"></div>
+              <button class="btn lacre" id="d-enviar" type="button" disabled>SELAR DENÚNCIA</button>
+            </div>
+            <div id="d-ok" hidden><span class="carimbo" style="color:var(--ouro-2)">REGISTRADA</span><p style="margin-top:14px">O acusado será avisado e terá 3 dias para se defender.</p></div>
+          </div>
+          <div class="painel"><h3>Força da denúncia</h3>
+            <div class="barra"><i id="d-barra"></i></div>
+            <p class="req" id="r1"><span class="m"></span>Descreve um fato, não uma opinião</p>
+            <p class="req" id="r2"><span class="m"></span>Diz quando aconteceu</p>
+            <p class="req" id="r3"><span class="m"></span>Tem uma testemunha</p>
+            <p class="req" id="r4"><span class="m"></span>Sem interesse pessoal no caso</p>
+            <div class="pergaminho" style="margin-top:18px"><p class="quem">LEI DOS SUSPEITOS · 1793</p><p class="f">Qualquer cidadão podia denunciar um vizinho, quase sem provas.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOSSIÊ -->
+      <section class="tela" id="t-dossie">
+        <div class="grid g-larga">
+          <div class="painel"><h3>Caso #4827 · Jeanne Morel, padeira<span class="status s-an">Em análise</span></h3>
+            <div class="lados">
+              <div class="pergaminho"><p class="quem">ACUSAÇÃO · PIERRE DUFOUR</p><p class="f">“Ela esconde farinha no porão.”</p></div>
+              <div class="pergaminho"><p class="quem">DEFESA · JEANNE MOREL</p><p class="f">“Meu porão foi inspecionado pela seção no dia 2 de nivoso.”</p></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px" id="decisao">
+              <button class="btn ouro" type="button" data-dec="ARQUIVADA" data-cor="var(--ouro-2)">ARQUIVAR</button>
+              <button class="btn borda" type="button" data-dec="EM INVESTIGAÇÃO" data-cor="#9FB6DE">INVESTIGAR</button>
+              <button class="btn lacre" type="button" data-dec="CALÚNIA · SELO K" data-cor="#F08A7E">DECLARAR CALÚNIA</button>
+            </div>
+            <span class="carimbo" id="carimbo" hidden></span>
+          </div>
+          <div class="grid" style="align-content:start">
+            <div class="atencao vm"><svg class="ilu" viewBox="0 0 64 64"><use href="#alerta"/></svg><div><b>Conflito de interesse</b><span>Dufour tem padaria na mesma rua e deve 300 libras à acusada.</span></div></div>
+            <div class="painel"><h3>Peso do denunciante</h3><b style="font-size:40px;font-weight:500;color:#F08A7E">23%</b><div class="barra"><i style="width:23%;background:var(--lacre-2)"></i></div><p style="color:var(--suave)">3 das 4 denúncias anteriores eram falsas.</p></div>
+            <div class="pergaminho"><p class="quem">DECLARAÇÃO DE 1789 · ARTIGO 9</p><p class="f">“Todo homem é presumido inocente até ser declarado culpado.”</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- REGISTRO K -->
+      <section class="tela" id="t-registro-k">
+        <div class="painel" style="margin-bottom:20px"><h3>Registro de calúnias</h3><p style="color:var(--suave)">Quem fez denúncias falsas de propósito. Segundo a tradição, a lei romana marcava o caluniador com a letra K.</p>
+          <div class="campo" style="max-width:360px;margin:16px 0 0"><label for="busca">Buscar</label><input id="busca" placeholder="Nome ou seção"></div></div>
+        <div class="cartazes">
+          <article class="cartaz"><p class="avis">AVISO AO PÚBLICO</p><div class="selo">K</div><h4>Pierre Dufour</h4><p>Padeiro · 3 calúnias</p></article>
+          <article class="cartaz"><p class="avis">AVISO AO PÚBLICO</p><div class="selo">K</div><h4>Gilles Moreau</h4><p>Taberneiro · 2 calúnias</p></article>
+          <article class="cartaz"><p class="avis">AVISO AO PÚBLICO</p><div class="selo">K</div><h4>Victoire Léger</h4><p>Comerciante · 2 calúnias</p></article>
+        </div>
+      </section>
+
+      <p class="nota">Protótipo. Pessoas e casos são fictícios; o contexto histórico é real.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const $=id=>document.getElementById(id),telas=['entrada','visao','denunciar','dossie','registro-k'];
+  const titulos={entrada:'Bem-vindo ao Calomnie',visao:'Visão geral',denunciar:'Nova denúncia',dossie:'Dossiê do caso','registro-k':'Registro de calúnias'};
+
+  // folhas de louro do emblema
+  (function(){let s='<path d="M58 118A60 56 0 0 1 34 30M102 118A60 56 0 0 0 126 30" fill="none" stroke="#C9A25A" stroke-width="2"/>';
+    for(let k=0;k<10;k++){const t=(115+k*13)*Math.PI/180,x=80+60*Math.cos(t),y=66+56*Math.sin(t),g=t*180/Math.PI+25;
+      s+='<ellipse cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="4.2" ry="10" transform="rotate('+g.toFixed(0)+' '+x.toFixed(1)+' '+y.toFixed(1)+')"/>';
+      s+='<ellipse cx="'+(160-x).toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="4.2" ry="10" transform="rotate('+(180-g).toFixed(0)+' '+(160-x).toFixed(1)+' '+y.toFixed(1)+')"/>';}
+    $('louro-esq').innerHTML=s;})();
+  // multidão do banner
+  (function(){let s='';for(let k=0;k<160;k++){const x=500+k*4.4+Math.random()*3,y=128+Math.random()*10;s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+(4+Math.random()*2).toFixed(1)+'"/><rect x="'+(x-5).toFixed(1)+'" y="'+(y+4).toFixed(1)+'" width="10" height="20"/>';}
+    $('multidao').innerHTML=s;})();
+
+  function mostrar(){const h=location.hash.slice(1),id=telas.includes(h)?h:'visao';
+    document.querySelectorAll('.tela').forEach(t=>t.classList.toggle('on',t.id==='t-'+id));
+    document.querySelectorAll('.menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
+    $('titulo-banner').textContent=titulos[id];scrollTo(0,0);}
+  addEventListener('hashchange',mostrar);mostrar();
+  $('entrar').addEventListener('click',()=>location.hash=$('e-perfil').value);
+  document.querySelectorAll('tr[data-ir]').forEach(tr=>tr.addEventListener('click',()=>location.hash=tr.dataset.ir));
+
+  let rep=true;$('cal').addEventListener('click',()=>{rep=!rep;$('cal1').textContent=rep?'14 de ventoso, ano II':'4 de março de 1794';$('cal2').textContent=rep?'4 de março de 1794':'14 de ventoso, ano II';});
+
+  // 1. força da denúncia
+  const fato=$('d-fato'),test=$('d-test'),rel=$('d-rel'),vago=/parece|aristocrat|não gosta|nao gosta|dizem que|acho que/i;
+  function avaliar(){const r1=fato.value.trim().length>25&&!vago.test(fato.value),r2=r1&&/ventoso|nivoso|dia|\d/i.test(fato.value),r3=test.value.trim().length>3,r4=rel.value==='ok';
+    [r1,r2,r3,r4].forEach((v,i)=>{const el=$('r'+(i+1));el.classList.toggle('ok',v);el.querySelector('.m').textContent=v?'✓':'';});
+    const n=[r1,r2,r3,r4].filter(Boolean).length,b=$('d-barra');b.style.width=(n*25||5)+'%';b.style.background=n<2?'var(--lacre-2)':n<4?'var(--ouro)':'var(--verde)';
+    $('d-enviar').disabled=!(r1&&n>=3);}
+  [fato,test,rel].forEach(el=>el.addEventListener('input',avaliar));avaliar();
+  $('d-enviar').addEventListener('click',()=>{$('form').hidden=true;$('d-ok').hidden=false;});
+  // 2. decisão
+  document.querySelectorAll('#decisao .btn').forEach(b=>b.addEventListener('click',()=>{const c=$('carimbo');c.textContent=b.dataset.dec;c.style.color=b.dataset.cor;c.hidden=false;}));
+  // 3. busca
+  $('busca').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.cartaz').forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(q));});
+})();
+</script>
