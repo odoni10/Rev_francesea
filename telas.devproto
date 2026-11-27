@@ -102,31 +102,6 @@
 					]
 				},
 				{
-					"id": "9biyruk",
-					"type": "image",
-					"name": "01-emblema-calomnie.svg",
-					"src": "imagens/calomnie-kit/svg/01-emblema-calomnie.svg",
-					"fit": "cover",
-					"x": 1267,
-					"y": -241,
-					"w": 262,
-					"h": 199,
-					"radius": 0,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
-					"filters": {},
-					"imagePosition": "left"
-				},
-				{
 					"id": "hq9tlfg",
 					"type": "text",
 					"name": "Texto 1",
@@ -217,30 +192,6 @@
 					"locked": false,
 					"stroke": "#C9A25A",
 					"strokeWidth": 2,
-					"filters": {}
-				},
-				{
-					"id": "1yh14ml",
-					"type": "image",
-					"name": "icone-porta-entrada.png",
-					"src": "imagens/calomnie-kit/png/icone-porta-entrada.png",
-					"fit": "cover",
-					"x": 1303,
-					"y": 97,
-					"w": 27,
-					"h": 30,
-					"radius": 0,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
 					"filters": {}
 				},
 				{
@@ -992,6 +943,30 @@
 					"filters": {}
 				},
 				{
+					"id": "4lnvrsi",
+					"type": "image",
+					"name": "01-emblema-calomnie.png (cópia)",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/01-emblema-calomnie.png",
+					"fit": "cover",
+					"x": 1278,
+					"y": -248,
+					"w": 233,
+					"h": 194,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
 					"id": "3zummy0",
 					"type": "text",
 					"name": "Texto 14",
@@ -1445,6 +1420,30 @@
 							"blend": ""
 						}
 					]
+				},
+				{
+					"id": "jp9gafk",
+					"type": "image",
+					"name": "icone-porta-entrada.png (cópia) (cópia)",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-porta-entrada.png",
+					"fit": "cover",
+					"x": 1303,
+					"y": 95,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -1589,31 +1588,6 @@
 					]
 				},
 				{
-					"id": "ugjh9oi",
-					"type": "image",
-					"name": "01-emblema-calomnie.svg",
-					"src": "imagens/calomnie-kit/svg/01-emblema-calomnie.svg",
-					"fit": "cover",
-					"x": 2767,
-					"y": -241,
-					"w": 262,
-					"h": 199,
-					"radius": 0,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
-					"filters": {},
-					"imagePosition": "left"
-				},
-				{
 					"id": "6ul10t4",
 					"type": "text",
 					"name": "Texto 1",
@@ -1704,30 +1678,6 @@
 					"locked": false,
 					"stroke": "#C9A25A",
 					"strokeWidth": 2,
-					"filters": {}
-				},
-				{
-					"id": "v8rot4i",
-					"type": "image",
-					"name": "icone-porta-entrada.png",
-					"src": "imagens/calomnie-kit/png/icone-porta-entrada.png",
-					"fit": "cover",
-					"x": 2803,
-					"y": 97,
-					"w": 27,
-					"h": 30,
-					"radius": 0,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
 					"filters": {}
 				},
 				{
@@ -2412,94 +2362,12 @@
 					]
 				},
 				{
-					"id": "wyr17am",
-					"type": "rect",
-					"name": "Retângulo 4 (cópia)",
-					"x": 3722,
-					"y": -70,
-					"w": 424,
-					"h": 642,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"fill": "#D9D9D9",
-					"stroke": "#111111",
-					"strokeWidth": 0,
-					"radius": 0,
-					"padding": [
-						0,
-						0,
-						0,
-						0
-					],
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
-					"filters": {},
-					"fills": [
-						{
-							"id": "legacy-fill-rmyf8p6",
-							"type": "solid",
-							"color": {
-								"var": "547kqvk"
-							},
-							"opacity": 1,
-							"visible": true,
-							"blend": ""
-						}
-					]
-				},
-				{
 					"id": "ed4xxlp",
 					"type": "text",
 					"name": "Texto 16",
 					"text": "Nova Denúncia",
 					"x": 3129,
 					"y": -56,
-					"w": 260,
-					"h": 40,
-					"fontSize": 30,
-					"fontWeight": 400,
-					"fontFamily": "Georgia",
-					"color": {
-						"var": "gu9g9rb"
-					},
-					"align": "left",
-					"lineHeight": 1.25,
-					"letterSpacing": 0,
-					"fill": "transparent",
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"padding": [
-						0,
-						0,
-						0,
-						0
-					],
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
-					"textShadows": [],
-					"filters": {}
-				},
-				{
-					"id": "gfn9bvp",
-					"type": "text",
-					"name": "Texto 16 (cópia)",
-					"text": "Força da Denúncia",
-					"x": 3737,
-					"y": -59,
 					"w": 260,
 					"h": 40,
 					"fontSize": 30,
@@ -2952,6 +2820,54 @@
 					"textShadows": [],
 					"filters": {},
 					"vAlign": "middle"
+				},
+				{
+					"id": "hsbpw7v",
+					"type": "image",
+					"name": "01-emblema-calomnie.png (cópia) (cópia)",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/01-emblema-calomnie.png",
+					"fit": "cover",
+					"x": 2769,
+					"y": -224,
+					"w": 233,
+					"h": 194,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
+				},
+				{
+					"id": "fiqrsvr",
+					"type": "image",
+					"name": "icone-porta-entrada.png (cópia)",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-porta-entrada.png",
+					"fit": "cover",
+					"x": 2803,
+					"y": 96,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {}
 				}
 			],
 			"padding": [
@@ -3096,31 +3012,6 @@
 					]
 				},
 				{
-					"id": "ypp5nlp",
-					"type": "image",
-					"name": "01-emblema-calomnie.svg",
-					"src": "imagens/calomnie-kit/svg/01-emblema-calomnie.svg",
-					"fit": "cover",
-					"x": 1254,
-					"y": 812,
-					"w": 262,
-					"h": 199,
-					"radius": 0,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
-					"filters": {},
-					"imagePosition": "left"
-				},
-				{
 					"id": "s5qophz",
 					"type": "text",
 					"name": "Texto 1",
@@ -3211,30 +3102,6 @@
 					"locked": false,
 					"stroke": "#C9A25A",
 					"strokeWidth": 2,
-					"filters": {}
-				},
-				{
-					"id": "4r7jn1c",
-					"type": "image",
-					"name": "icone-porta-entrada.png",
-					"src": "imagens/calomnie-kit/png/icone-porta-entrada.png",
-					"fit": "cover",
-					"x": 1290,
-					"y": 1150,
-					"w": 27,
-					"h": 30,
-					"radius": 0,
-					"opacity": 1,
-					"rotation": 0,
-					"visible": true,
-					"locked": false,
-					"shadows": [],
-					"outline": {
-						"width": 0,
-						"style": "solid",
-						"color": "#0D99FF",
-						"offset": 0
-					},
 					"filters": {}
 				},
 				{
@@ -4720,6 +4587,70 @@
 						"offset": 0
 					},
 					"textShadows": [],
+					"filters": {}
+				},
+				{
+					"id": "9yz1vjm",
+					"type": "image",
+					"name": "01-emblema-calomnie.png (cópia) (cópia) (cópia)",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/01-emblema-calomnie.png",
+					"fit": "cover",
+					"x": 1265,
+					"y": 829,
+					"w": 233,
+					"h": 194,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
+					"filters": {},
+					"fills": [
+						{
+							"id": "legacy-image-9yz1vjm",
+							"type": "image",
+							"opacity": 1,
+							"visible": true,
+							"blend": "",
+							"image": {
+								"src": "imagens/CALOMNIE-versao-final/kit/png/01-emblema-calomnie.png",
+								"mode": "cover",
+								"position": "center",
+								"transform": null,
+								"adjustments": {}
+							}
+						}
+					]
+				},
+				{
+					"id": "j3yg19w",
+					"type": "image",
+					"name": "icone-porta-entrada.png",
+					"src": "imagens/CALOMNIE-versao-final/kit/png/icone-porta-entrada.png",
+					"fit": "cover",
+					"x": 1290,
+					"y": 1149,
+					"w": 27,
+					"h": 30,
+					"radius": 0,
+					"opacity": 1,
+					"rotation": 0,
+					"visible": true,
+					"locked": false,
+					"shadows": [],
+					"outline": {
+						"width": 0,
+						"style": "solid",
+						"color": "#0D99FF",
+						"offset": 0
+					},
 					"filters": {}
 				}
 			],
